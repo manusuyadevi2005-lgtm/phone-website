@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1776408056663,
+    "name": "USB-C Cable",
+    "price": 15,
+    "category": "Cables",
+    "description": "Fast charging cable",
+    "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+    "stock": 100,
+    "rating": 4.5
+  }
+]

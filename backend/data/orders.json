@@ -1,0 +1,57 @@
+[
+  {
+    "orderId": 1776408404435,
+    "userId": 1776408379826,
+    "products": [
+      {
+        "id": 1776408056663,
+        "name": "USB-C Cable",
+        "price": 15,
+        "quantity": 2
+      }
+    ],
+    "totalAmount": 30,
+    "paymentMethod": "Card",
+    "status": "Processing"
+  },
+  {
+    "orderId": 1776408773885,
+    "userId": 1776408379826,
+    "products": [
+      {
+        "id": 1776408056663,
+        "name": "USB-C Cable",
+        "price": 15,
+        "category": "Cables",
+        "description": "Fast charging cable",
+        "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+        "stock": 100,
+        "rating": 4.5,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 15,
+    "paymentMethod": "Card",
+    "status": "Processing"
+  },
+  {
+    "orderId": 1776408969760,
+    "userId": 1776408379826,
+    "products": [
+      {
+        "id": 1776408056663,
+        "name": "USB-C Cable",
+        "price": 15,
+        "category": "Cables",
+        "description": "Fast charging cable",
+        "image": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+        "stock": 100,
+        "rating": 4.5,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 15,
+    "paymentMethod": "Card",
+    "status": "Processing"
+  }
+]
